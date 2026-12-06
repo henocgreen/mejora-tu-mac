@@ -1,0 +1,9 @@
+# Comprueba que los scripts tengan sintaxis válida de zsh en macOS.
+name: revisar
+on: [push, pull_request]
+jobs:
+  sintaxis:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: for f in scripts/*.sh; do zsh -n "$f" && echo "OK $f"; done
