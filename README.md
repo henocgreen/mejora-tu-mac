@@ -35,6 +35,15 @@ El agente sigue las reglas de [`AGENTS.md`](AGENTS.md): diagnostica primero, pid
 | `scripts/revision_malware.sh` | LaunchAgents de terceros y su firma, elementos de inicio, perfiles, proxy/DNS, `/etc/hosts`, extensiones de Safari y Chrome, procesos y apps sin firma válida, adware conocido | No |
 | `scripts/deshacer_movimientos.sh` | Regresa archivos a su lugar original a partir de un registro `origen<TAB>destino` | Sí: solo mueve los archivos listados, sin sobrescribir |
 
+## 🧰 Más herramientas para tu Mac
+
+| Repo | Qué hace |
+|------|----------|
+| [limpia-cache-mac](https://github.com/henocgreen/limpia-cache-mac) | 🧹 Libera gigas de caché sin miedo |
+| [memoria-mac](https://github.com/henocgreen/memoria-mac) | 🧠 ¿Por qué va lenta mi Mac? |
+| [duplicados-mac](https://github.com/henocgreen/duplicados-mac) | 👯 Encuentra archivos repetidos |
+| [ordena-escritorio-mac](https://github.com/henocgreen/ordena-escritorio-mac) | 🗂️ Escritorio ordenado en un comando |
+
 ## Contribuir
 
 Se aceptan *issues* y *pull requests*: nuevas revisiones, compatibilidad con más versiones de macOS o mejores explicaciones. Mantén los scripts de solo lectura salvo que el nombre y la ayuda digan lo contrario.
